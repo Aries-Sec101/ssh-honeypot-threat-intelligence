@@ -5,6 +5,8 @@ B.Tech cybersecurity project at Glocal University · Bilal Azeem
 
 I built a dashboard to investigate SSH activity in a controlled Cowrie lab. It groups events by source, explains the score for each profile and lets a reviewer trace a technique match back to a command.
 
+**[Open the interactive SSH dashboard ↗](https://aries-ssh-lab.mossyitem17.chatgpt.site)** · 19 synthetic events · No installation required
+
 **Run the demo on Windows, Linux or macOS** with Python 3.12. The included synthetic events let you explore the dashboard without installing Kali, VMware or Cowrie.
 
 ![Streamlit dashboard showing 93 stored events, three sources and three failed logins](docs/dashboard.webp)
