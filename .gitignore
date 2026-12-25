@@ -10,3 +10,8 @@ reports/
 data/
 *.pem
 *.key
+*.jsonl
+!examples/demo.jsonl
+*.pdf
+.pytest_cache/
+.streamlit/secrets.toml
